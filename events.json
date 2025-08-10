@@ -1,0 +1,53 @@
+[
+    {
+        "id": "event-1",
+        "title": "First Semester Begins",
+        "description": "Commencement of 2023/2024 first semester",
+        "date": "2023-09-11",
+        "type": "academic",
+        "semester": "first",
+        "location": "Faculty of Computing"
+    },
+    {
+        "id": "event-2",
+        "title": "Orientation for Fresh Students",
+        "description": "Orientation program for new computing students",
+        "date": "2023-09-15",
+        "type": "event",
+        "semester": "first",
+        "location": "Faculty Auditorium"
+    },
+    {
+        "id": "event-3",
+        "title": "Mid-Semester Break",
+        "description": "One week mid-semester break",
+        "date": "2023-10-23",
+        "type": "academic",
+        "semester": "first"
+    },
+    {
+        "id": "event-4",
+        "title": "Computing Week",
+        "description": "Annual computing week with workshops and competitions",
+        "date": "2023-11-06",
+        "type": "event",
+        "semester": "first",
+        "location": "Faculty Premises"
+    },
+    {
+        "id": "event-5",
+        "title": "First Semester Exams",
+        "description": "First semester examinations begin",
+        "date": "2023-12-04",
+        "type": "academic",
+        "semester": "first"
+    },
+    {
+        "id": "event-6",
+        "title": "Second Semester Begins",
+        "description": "Commencement of 2023/2024 second semester",
+        "date": "2024-01-15",
+        "type": "academic",
+        "semester": "second"
+    }
+]

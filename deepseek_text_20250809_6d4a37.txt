@@ -1,0 +1,19 @@
+maduka-computing/
+├── index.html
+├── blog.html
+├── calendar.html
+├── payments.html
+├── contact.html
+├── admin.html
+├── admin/
+│   ├── dashboard.html
+│   └── payments.html
+├── css/
+│   └── style.css
+├── js/
+│   └── scripts.js
+├── data/
+│   ├── posts.json
+│   ├── events.json
+│   └── payments.json
+└── images/

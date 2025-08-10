@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Management | Faculty of Computing | Maduka University</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div id="admin-container">
+        <aside class="admin-sidebar">
+            <div class="admin-brand">
+                <img src="maduka-logo.png" alt="Maduka University Logo">
+                <h2>Faculty of Computing</h2>
+                <p>Admin Dashboard</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                    <li class="active"><a href="payments.html"><i class="fas fa-money-bill-wave"></i> Payments</a></li>
+                    <li><a href="admin.html"><i class="fas fa-newspaper"></i> News/Updates</a></li>
+                    <li><a href="calendar.html"><i class="fas fa-calendar-alt"></i> Calendar</a></li>
+                    <li><a href="#"><i class="fas fa-users"></i> Students</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="admin-main">
+            <header class="admin-header">
+                <div class="header-left">
+                    <h1>Payment Management</h1>
+                </div>
+                <div class="header-right">
+                    <div class="user-profile">
+                        <img src="../images/admin-avatar.jpg" alt="Admin">
+                        <span>Admin User</span>
+                        <button id="logout-btn"><i class="fas fa-sign-out-alt"></i></button>
+                    </div>
+                </div>
+            </header>
+
+            <div class="payment-management">
+                <div class="payment-filters">
+                    <div class="filter-group">
+                        <label for="payment-type">Payment Type:</label>
+                        <select id="payment-type">
+                            <option value="all">All Types</option>
+                            <option value="dues">Departmental Dues</option>
+                            <option value="event">Faculty Event</option>
+                            <option value="other">Other Payment</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="date-range">Date Range:</label>
+                        <select id="date-range">
+                            <option value="all">All Time</option>
+                            <option value="today">Today</option>
+                            <option value="week">This Week</option>
+                            <option value="month">This Month</option>
+                            <option value="custom">Custom Range</option>
+                        </select>
+                    </div>
+                    <div class="filter-group" id="custom-date-range" style="display: none;">
+                        <label for="start-date">From:</label>
+                        <input type="date" id="start-date">
+                        <label for="end-date">To:</label>
+                        <input type="date" id="end-date">
+                    </div>
+                    <button id="apply-filters" class="btn">Apply Filters</button>
+                    <button id="export-payments" class="btn btn-secondary">
+                        <i class="fas fa-file-export"></i> Export
+                    </button>
+                </div>
+
+                <div class="payment-actions">
+                    <button id="send-receipts" class="btn">
+                        <i class="fas fa-envelope"></i> Send Receipts
+                    </button>
+                    <button id="send-reminders" class="btn btn-secondary">
+                        <i class="fas fa-bell"></i> Send Reminders
+                    </button>
+                </div>
+
+                <div class="payment-table-container">
+                    <table id="payments-table">
+                        <thead>
+                            <tr>
+                                <th><input type="checkbox" id="select-all"></th>
+                                <th>ID</th>
+                                <th>Student Name</th>
+                                <th>Email</th>
+                                <th>Level</th>
+                                <th>Type</th>
+                                <th>Amount</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Payments will be loaded here -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="pagination-controls">
+                    <button id="prev-page" disabled><i class="fas fa-chevron-left"></i></button>
+                    <span id="page-info">Page 1 of 1</span>
+                    <button id="next-page" disabled><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Email Template Modal -->
+    <div id="email-modal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Send Email</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="email-form">
+                    <div class="form-group">
+                        <label for="email-subject">Subject</label>
+                        <input type="text" id="email-subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email-template">Template</label>
+                        <select id="email-template">
+                            <option value="receipt">Payment Receipt</option>
+                            <option value="reminder">Payment Reminder</option>
+                            <option value="custom">Custom Message</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="email-message">Message</label>
+                        <textarea id="email-message" rows="8" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="recipient-count">Recipients</label>
+                        <input type="text" id="recipient-count" readonly>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn">Send Emails</button>
+                        <button type="button" class="btn btn-secondary close-modal">Cancel</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

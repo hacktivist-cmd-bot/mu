@@ -1,0 +1,42 @@
+[
+    {
+        "id": "post-1",
+        "title": "New Academic Calendar Released",
+        "author": "Dean's Office",
+        "date": "2023-10-01",
+        "content": "The Faculty of Computing has released the academic calendar for the 2023/2024 session. All students are advised to download and familiarize themselves with the important dates and deadlines.",
+        "excerpt": "The Faculty of Computing has released the academic calendar for the 2023/2024 session."
+    },
+    {
+        "id": "post-2",
+        "title": "Computing Week 2023 Announcement",
+        "author": "Faculty President",
+        "date": "2023-09-25",
+        "content": "The annual Computing Week will hold from November 6-10, 2023. This year's theme is 'Innovation and Emerging Technologies'. There will be workshops, hackathons, and guest lectures from industry leaders.",
+        "excerpt": "The annual Computing Week will hold from November 6-10, 2023."
+    },
+    {
+        "id": "post-3",
+        "title": "Departmental Dues Payment Deadline",
+        "author": "Faculty Accountant",
+        "date": "2023-09-20",
+        "content": "This is to inform all students that the deadline for payment of departmental dues is October 31, 2023. Late payments will attract a penalty fee of ₦1,000.",
+        "excerpt": "Deadline for payment of departmental dues is October 31, 2023."
+    },
+    {
+        "id": "post-4",
+        "title": "Call for Final Year Project Topics",
+        "author": "HOD, Computer Science",
+        "date": "2023-09-15",
+        "content": "All 400 level Computer Science students are required to submit their final year project topics for approval by October 15, 2023. Please see your project supervisor for guidance.",
+        "excerpt": "400 level students to submit final year project topics by October 15."
+    },
+    {
+        "id": "post-5",
+        "title": "Faculty Library Extended Hours",
+        "author": "Faculty Librarian",
+        "date": "2023-09-10",
+        "content": "During the examination period (November 15 - December 15), the faculty library will remain open until 10:00 PM daily to accommodate students' study needs.",
+        "excerpt": "Faculty library extends opening hours during examination period."
+    }
+]

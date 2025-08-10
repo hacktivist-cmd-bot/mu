@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pay Dues | Faculty of Computing | Maduka University</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="maduka-logo.png" alt="Maduka University Logo">
+                <h1>Faculty of Computing</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="blog.html">Updates</a></li>
+                    <li><a href="calendar.html">Calendar</a></li>
+                    <li><a href="payments.html">Pay Dues</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="admin.html">Admin</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main class="payments-container">
+        <div class="container">
+            <h2>Departmental Dues Payment</h2>
+            
+            <div class="payment-steps">
+                <div class="step active" id="step1">
+                    <span>1</span>
+                    <p>Student Details</p>
+                </div>
+                <div class="step" id="step2">
+                    <span>2</span>
+                    <p>Payment</p>
+                </div>
+                <div class="step" id="step3">
+                    <span>3</span>
+                    <p>Confirmation</p>
+                </div>
+            </div>
+            
+            <form id="student-details-form" class="payment-form active">
+                <h3>Student Information</h3>
+                <div class="form-group">
+                    <label for="full-name">Full Name</label>
+                    <input type="text" id="full-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="student-id">Student ID</label>
+                    <input type="text" id="student-id" required>
+                </div>
+                <div class="form-group">
+                    <label for="student-email">Email (@maduka.edu.ng)</label>
+                    <input type="email" id="student-email" required>
+                    <span class="error-message" id="email-error"></span>
+                </div>
+                <div class="form-group">
+                    <label for="student-level">Current Level</label>
+                    <select id="student-level" required>
+                        <option value="">Select Level</option>
+                        <option value="100">100 Level</option>
+                        <option value="200">200 Level</option>
+                        <option value="300">300 Level</option>
+                        <option value="400">400 Level</option>
+                        <option value="500">500 Level</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="payment-purpose">Payment Purpose</label>
+                    <select id="payment-purpose" required>
+                        <option value="">Select Purpose</option>
+                        <option value="dues">Departmental Dues</option>
+                        <option value="event">Faculty Event</option>
+                        <option value="other">Other Payment</option>
+                    </select>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="btn">Proceed to Payment</button>
+                </div>
+            </form>
+            
+            <div id="payment-options" class="payment-form hidden">
+                <h3>Select Payment Option</h3>
+                <div class="payment-cards">
+                    <div class="payment-card">
+                        <h4>Departmental Dues</h4>
+                        <p class="amount">₦5,000</p>
+                        <button class="btn pay-btn" data-amount="500000" data-description="Departmental Dues">Pay Now</button>
+                    </div>
+                    <div class="payment-card">
+                        <h4>Faculty Event</h4>
+                        <p class="amount">₦2,500</p>
+                        <button class="btn pay-btn" data-amount="250000" data-description="Faculty Event">Pay Now</button>
+                    </div>
+                    <div class="payment-card">
+                        <h4>Other Payment</h4>
+                        <p class="amount">Custom Amount</p>
+                        <button class="btn" id="custom-amount-btn">Enter Amount</button>
+                    </div>
+                </div>
+                
+                <div id="custom-amount-form" class="hidden">
+                    <div class="form-group">
+                        <label for="custom-amount">Amount (₦)</label>
+                        <input type="number" id="custom-amount" min="100" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="custom-description">Description</label>
+                        <input type="text" id="custom-description" required>
+                    </div>
+                    <div class="form-actions">
+                        <button class="btn" id="proceed-custom-payment">Proceed to Pay</button>
+                        <button class="btn btn-secondary" id="cancel-custom-payment">Cancel</button>
+                    </div>
+                </div>
+                
+                <div class="form-actions">
+                    <button class="btn btn-secondary" id="back-to-details">Back</button>
+                </div>
+            </div>
+            
+            <div id="payment-confirmation" class="payment-form hidden">
+                <div class="confirmation-message">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Payment Successful!</h3>
+                    <p id="confirmation-details"></p>
+                    <p>A receipt has been sent to your email.</p>
+                    <button class="btn" id="new-payment">Make Another Payment</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Faculty of Computing</h3>
+                    <p>Maduka University</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="blog.html">Updates</a></li>
+                        <li><a href="calendar.html">Academic Calendar</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>Email: computing@maduka.edu.ng</p>
+                    <p>Phone: +234 812 345 6789</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Maduka University - Faculty of Computing. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://js.paystack.co/v1/inline.js"></script>
+    <script src="scripts.js"></script>
+</body>
+</html>

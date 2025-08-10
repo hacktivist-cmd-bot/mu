@@ -1,0 +1,32 @@
+[
+    {
+        "id": "MADUKA-ABC123",
+        "studentName": "John Doe",
+        "email": "john.doe@maduka.edu.ng",
+        "level": "300",
+        "type": "dues",
+        "amount": 5000,
+        "date": "2023-10-15T10:30:00Z",
+        "status": "completed"
+    },
+    {
+        "id": "MADUKA-DEF456",
+        "studentName": "Jane Smith",
+        "email": "jane.smith@maduka.edu.ng",
+        "level": "200",
+        "type": "event",
+        "amount": 2500,
+        "date": "2023-10-14T14:15:00Z",
+        "status": "completed"
+    },
+    {
+        "id": "MADUKA-GHI789",
+        "studentName": "Michael Johnson",
+        "email": "michael.johnson@maduka.edu.ng",
+        "level": "400",
+        "type": "other",
+        "amount": 1000,
+        "date": "2023-10-12T09:45:00Z",
+        "status": "pending"
+    }
+]
